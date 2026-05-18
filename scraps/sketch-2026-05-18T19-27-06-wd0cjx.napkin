@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "created": "2026-05-18T19:27:06.589Z",
+  "modified": "2026-05-18T19:35:32.788Z",
+  "objects": [
+    {
+      "id": "6amu4nwf8",
+      "type": "rect",
+      "x": -115,
+      "y": 120,
+      "width": 941,
+      "height": 584,
+      "data": {
+        "fill": null,
+        "stroke": "#8B2500",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "b18yt556b",
+      "type": "text",
+      "x": 276,
+      "y": 85,
+      "data": {
+        "content": "LANDING PAGE",
+        "fontSize": 16,
+        "color": "#000000",
+        "bold": false
+      },
+      "width": 114,
+      "height": 21
+    },
+    {
+      "id": "zhzsd6xoy",
+      "type": "rect",
+      "x": -97,
+      "y": 142,
+      "width": 896,
+      "height": 67,
+      "data": {
+        "fill": null,
+        "stroke": "#000000",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "4dwyh5pbk",
+      "type": "text",
+      "x": -77,
+      "y": 179,
+      "data": {
+        "content": "LOGO",
+        "fontSize": 16,
+        "color": "#000000",
+        "bold": false
+      },
+      "width": 44,
+      "height": 21
+    },
+    {
+      "id": "g16ww7eam",
+      "type": "text",
+      "x": 313,
+      "y": 184,
+      "data": {
+        "content": "NAV BAR",
+        "fontSize": 16,
+        "color": "#000000",
+        "bold": false
+      },
+      "width": 67,
+      "height": 21
+    },
+    {
+      "id": "2plpws52y",
+      "type": "text",
+      "x": 721,
+      "y": 180,
+      "data": {
+        "content": "CTA",
+        "fontSize": 16,
+        "color": "#000000",
+        "bold": false
+      },
+      "width": 30,
+      "height": 21
+    },
+    {
+      "id": "ltfs5uf02",
+      "type": "rect",
+      "x": 336,
+      "y": 254,
+      "width": 442,
+      "height": 414,
+      "data": {
+        "fill": null,
+        "stroke": "#000000",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "j7vh8zweh",
+      "type": "text",
+      "x": 478,
+      "y": 411,
+      "data": {
+        "content": "MODEL IMAGE",
+        "fontSize": 16,
+        "color": "#000000",
+        "bold": false
+      },
+      "width": 108,
+      "height": 21
+    },
+    {
+      "id": "pbffr6c3f",
+      "type": "text",
+      "x": -78,
+      "y": 278,
+      "data": {
+        "content": "HERO TEXT",
+        "fontSize": 16,
+        "color": "#000000",
+        "bold": false
+      },
+      "width": 87,
+      "height": 21
+    },
+    {
+      "id": "n0vt7s35j",
+      "type": "text",
+      "x": -58,
+      "y": 380,
+      "data": {
+        "content": "HERO SUBTEXT",
+        "fontSize": 16,
+        "color": "#000000",
+        "bold": false
+      },
+      "width": 119,
+      "height": 21
+    }
+  ]
+}
